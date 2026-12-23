@@ -1,0 +1,278 @@
+
+/* ==============================
+   Website Navigation
+============================== */
+
+.site-nav {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 18px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #111c2d;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    position: relative;
+    z-index: 100;
+}
+
+.site-logo {
+    color: var(--text-primary, #ffffff);
+    font-size: 21px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-logo span {
+    color: #6debdf;
+}
+
+.site-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.site-links a {
+    color: var(--text-primary, #ffffff);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.site-links a:hover,
+.site-links a.active {
+    color: #6debdf;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--text-primary, #ffffff);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 700px) {
+    .site-nav {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .site-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 20px 0 5px;
+    }
+
+    .site-links.open {
+        display: flex;
+    }
+}
+
+
+/* ==============================
+   Common Content Pages
+============================== */
+
+.page-container {
+    width: min(900px, 90%);
+    margin: 60px auto;
+    color: var(--text-primary, #f1f5f9);
+}
+
+.page-hero {
+    text-align: center;
+    padding: 45px 20px;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+}
+
+.eyebrow {
+    color: #6debdf;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.page-hero h1 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.page-hero p {
+    color: #aab6c8;
+    line-height: 1.8;
+}
+
+.content-section {
+    padding: 25px;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+}
+
+.content-section h2 {
+    color: #6debdf;
+    margin-bottom: 15px;
+}
+
+.content-section p,
+.content-section li {
+    color: #b8c4d6;
+    line-height: 1.9;
+}
+
+.content-section ul {
+    padding-left: 22px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 25px;
+    color: #8c9aaf;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .page-hero h1 {
+        font-size: 28px;
+    }
+
+    .content-section {
+        padding: 20px;
+    }
+}
+
+
+/* ==============================
+   Professional Header
+============================== */
+
+.site-nav {
+    min-height: 68px;
+    padding: 14px 5%;
+    background: #111c2d;
+    border-bottom: 1px solid rgba(109, 235, 223, 0.12);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.site-logo {
+    font-size: 23px;
+    letter-spacing: -0.5px;
+}
+
+.site-links {
+    gap: 28px;
+}
+
+.site-links a {
+    font-weight: 500;
+    position: relative;
+    transition: color 0.25s ease;
+}
+
+.site-links a:hover,
+.site-links a.active {
+    color: #6debdf;
+}
+
+.site-links a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 100%;
+    height: 2px;
+    background: #6debdf;
+    border-radius: 5px;
+}
+
+/* ==============================
+   Professional Footer
+============================== */
+
+.site-footer {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 30px 5%;
+    margin-top: 60px;
+    background: #111c2d;
+    border-top: 1px solid rgba(109, 235, 223, 0.12);
+    text-align: center;
+}
+
+.site-footer p {
+    color: #aab6c8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 5px 0;
+}
+
+.site-footer a {
+    color: #6debdf;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   Page Animation
+============================== */
+
+.page-container {
+    animation: pageFadeIn 0.45s ease;
+}
+
+@keyframes pageFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==============================
+   Mobile Improvements
+============================== */
+
+@media (max-width: 700px) {
+
+    .site-nav {
+        padding: 15px 5%;
+    }
+
+    .site-links {
+        gap: 20px;
+    }
+
+    .site-links a.active::after {
+        display: none;
+    }
+
+    .site-footer {
+        padding: 24px 5%;
+        margin-top: 40px;
+    }
+}
